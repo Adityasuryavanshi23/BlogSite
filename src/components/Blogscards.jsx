@@ -37,7 +37,7 @@ export const Blogscards = ({ movie, toggle, settoggle }) => {
       </div>
       <p className="text-2xl capitalize  font-bold dark:text-cyan-400 ">
         Description
-        <span className="text-lg  font-medium dark:text-white"> : {story}</span>
+        <span className="text-lg  font-medium dark:text-white"> : {story}s</span>
       </p>
       <div className="flex justify-between items-center">
         <p className="mt-4 ">
