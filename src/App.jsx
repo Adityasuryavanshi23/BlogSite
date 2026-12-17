@@ -11,7 +11,7 @@ function App() {
       <Header toggle={toggle} settoggle={settoggle} />
       <main className="min-h-[80vh] max-w-screen-xl mx-auto p-4">
         <Allroutes />
-        hello
+        
       </main>
       <Footer />
     </div>
