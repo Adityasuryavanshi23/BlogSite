@@ -1,6 +1,6 @@
 # GitHub Sync Test
 
-hello how are you all everyone\
+hello from github
 \
 hello we are pleased to have you all in my homes asdawd wdadwa\
 
