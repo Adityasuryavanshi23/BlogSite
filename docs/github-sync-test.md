@@ -11,13 +11,7 @@ waD\
 wa\
 DWA
 
-dWAd\
-\
-\
-DawD\
-waD\
-waD\
-awD
+
 
 waD
 
