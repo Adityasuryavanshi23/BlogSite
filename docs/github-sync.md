@@ -8,24 +8,6 @@ dWAd\
 \
 DawD\
 waD\
-waD\
-awD
-
-waD
-
-waD
-
-waD
-
-waD\
-WAd
-
-wad
-
-wadWA\
-d
-
-wad
 
 waD
 
